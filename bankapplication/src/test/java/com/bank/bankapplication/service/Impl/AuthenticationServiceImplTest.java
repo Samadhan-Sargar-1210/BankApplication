@@ -2,7 +2,7 @@ package com.bank.bankapplication.service.Impl;
 
 import com.bank.bankapplication.config.JwtService;
 import com.bank.bankapplication.dto.Request.LoginRequest;
-import com.bank.bankapplication.dto.Request.LoginResponse;
+import com.bank.bankapplication.dto.Response.LoginResponse;
 import com.bank.bankapplication.dto.Request.RegistrationRequest;
 import com.bank.bankapplication.entity.UserRegistration;
 import com.bank.bankapplication.exception.EmailAlreadyRegisteredException;

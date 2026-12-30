@@ -1,7 +1,7 @@
 package com.bank.bankapplication.controller;
 
 import com.bank.bankapplication.dto.Request.LoginRequest;
-import com.bank.bankapplication.dto.Request.LoginResponse;
+import com.bank.bankapplication.dto.Response.LoginResponse;
 import com.bank.bankapplication.dto.Request.RegistrationRequest;
 import com.bank.bankapplication.service.AuthenticationService;
 import jakarta.validation.Valid;
@@ -17,6 +17,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/auth")
 public class AuthenticationController {
     private final AuthenticationService authenticationService;
+
     @Autowired
     public AuthenticationController(AuthenticationService authenticationService) {
         this.authenticationService = authenticationService;

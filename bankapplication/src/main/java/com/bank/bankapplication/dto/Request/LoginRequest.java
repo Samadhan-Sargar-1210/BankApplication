@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-public class LoginRequest {
+public class  LoginRequest {
 
     @NotBlank(message = "Email is required")
     @Email(message = "Invalid email format")

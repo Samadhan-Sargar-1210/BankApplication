@@ -1,4 +1,4 @@
-package com.bank.bankapplication.dto.Request;
+package com.bank.bankapplication.dto.Response;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

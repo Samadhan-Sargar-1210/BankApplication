@@ -1,7 +1,7 @@
 package com.bank.bankapplication.controller;
 
 import com.bank.bankapplication.dto.Request.LoginRequest;
-import com.bank.bankapplication.dto.Request.LoginResponse;
+import com.bank.bankapplication.dto.Response.LoginResponse;
 import com.bank.bankapplication.dto.Request.RegistrationRequest;
 import com.bank.bankapplication.service.AuthenticationService;
 import org.junit.jupiter.api.DisplayName;
